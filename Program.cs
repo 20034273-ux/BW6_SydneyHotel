@@ -66,7 +66,7 @@ namespace SydneyHotel
 }
         static void Main(string[] args)
         {
-            Console.WriteLine(".................WELCOME TO SYDNEY HOTEL RESERVATION SYSTEM...............");
+            Console.WriteLine(".................welcome to sydney hotel reservation system...............");
             Console.Write("\nEnter no. of Customer: ");
             int n = Convert.ToInt32(Console.ReadLine());
             Console.WriteLine("\n--------------------------------------------------------------------\n");
